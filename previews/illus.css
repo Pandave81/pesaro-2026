@@ -1,0 +1,16 @@
+/* Collega le classi delle illustrazioni alle variabili --i-* di ogni variante */
+.w-sky1s{stop-color:var(--i-sky1)} .w-sky2s{stop-color:var(--i-sky2)}
+.w-sea1s{stop-color:var(--i-sea1)} .w-sea2s{stop-color:var(--i-sea2)}
+.w-sea{fill:var(--i-sea2)} .w-sea-line{stroke:var(--i-shine)}
+.w-cloud{fill:var(--i-cloud)} .w-sun{fill:var(--i-sun)}
+.w-hill{fill:var(--i-hill)} .w-hill2{fill:var(--i-hill2)}
+.w-leaf{fill:var(--i-leaf)} .w-leaf2{fill:var(--i-leaf2)} .w-trunk{fill:var(--i-trunk)}
+.w-sand{fill:var(--i-sand)} .w-sand2{fill:var(--i-sand2)}
+.w-water{fill:var(--i-sea1)} .w-ice{fill:var(--i-ice)}
+.w-stone{fill:var(--i-stone)} .w-stone2{fill:var(--i-stone2)} .w-roof{fill:var(--i-roof)}
+.w-bronze{fill:var(--i-bronze)} .w-bronze2{stroke:var(--i-bronze2)} .w-shine{stroke:var(--i-shine)}
+.w-light{fill:var(--i-light)} .w-flame{fill:var(--i-flame)} .w-candle{fill:var(--i-candle)}
+.w-snow{fill:var(--i-snow)} .w-ink{stroke:var(--i-ink)}
+.w-bg{fill:var(--i-bg)} .w-bg-dusk{fill:var(--i-dusk)}
+.w-sail{fill:var(--i-candle)} .w-boat{fill:var(--i-trunk)} .w-bird{stroke:var(--i-ink)}
+[data-illus] svg{display:block;width:100%;height:100%}

@@ -1,0 +1,77 @@
+/* Token di design confermati (docs/decisioni.md, checkpoint 2).
+   Unica fonte di colori e font dell'app: altrove si usano solo var(--...). */
+:root {
+  /* Colori interfaccia (variante B · Adriatico) */
+  --bg: #F5F1E8;
+  --surface: #FFFDF8;
+  --surface-2: #EAE4D6;
+  --primary: #1E5A78;
+  --primary-strong: #154258;
+  --primary-ink: #FFFFFF;
+  --primary-soft: #DCE8EE;
+  --accent: #D27C55;
+  --accent-soft: #F6E1D5;
+  --accent-ink: #94482A;
+  --text: #17232B;
+  --muted: #65727A;
+  --line: #E3DCCD;
+  --on-dark: #FFF8EE;
+  --on-dark-muted: rgba(255, 248, 238, .78);
+  --scrim: rgba(23, 35, 43, .72);
+  --scrim-0: rgba(23, 35, 43, 0);
+  --nav-bg: rgba(255, 253, 248, .94);
+  --success: #3E7B5B;
+  --success-soft: #DDEDE3;
+
+  /* Tipografia (layout A) */
+  --font-serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+  --fs-xs: 11.5px;
+  --fs-sm: 13px;
+  --fs-md: 15px;
+  --fs-lg: 21px;
+  --fs-xl: 28px;
+  --fs-hero: 44px;
+
+  /* Forma e ritmo (layout A) */
+  --r-lg: 24px;
+  --r-md: 18px;
+  --r-sm: 12px;
+  --r-pill: 999px;
+  --shadow: 0 10px 30px -14px rgba(23, 50, 66, .30), 0 2px 6px -2px rgba(23, 50, 66, .08);
+  --shadow-soft: 0 4px 14px -8px rgba(23, 50, 66, .25);
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 26px;
+  --page-x: 20px;
+  --nav-h: 72px;
+
+  /* Illustrazioni: palette di giorno (Adriatico) */
+  --i-sky1: #DCE9EF; --i-sky2: #F5EEE2;
+  --i-sea1: #9CC3D3; --i-sea2: #3F7F9C;
+  --i-cloud: #FFFFFF; --i-sun: #F4C9A8;
+  --i-hill: #7E9D7A; --i-hill2: #A9C0A0;
+  --i-leaf: #4E7556; --i-leaf2: #6E9471; --i-trunk: #6E5642;
+  --i-sand: #EFE3CB; --i-sand2: #DBC69C; --i-ice: #DDEEF4;
+  --i-stone: #EAD9BE; --i-stone2: #D4BC97; --i-roof: #D27C55;
+  --i-bronze: #A57A45; --i-bronze2: #5F4527; --i-shine: #FFFFFF;
+  --i-light: #F6C46E; --i-flame: #F0A23C; --i-candle: #FFF6E6;
+  --i-snow: #FFFFFF; --i-ink: #2F4752; --i-bg: #E9F0F0; --i-dusk: #3E6077;
+}
+
+/* Testata serale (dalla variante C, nei colori Adriatico) */
+[data-tone="sera"] {
+  --i-sky1: #1B3A50; --i-sky2: #B9806A;
+  --i-sea1: #5D879D; --i-sea2: #1D465E;
+  --i-cloud: #E3BFAA; --i-sun: #F0B489;
+  --i-hill: #3B5853; --i-hill2: #5A726E;
+  --i-leaf: #2D473E; --i-leaf2: #426052; --i-trunk: #3A2D25;
+  --i-sand: #D3BB98; --i-sand2: #B99D74;
+  --i-stone: #D8C3A2; --i-stone2: #B8A07C; --i-roof: #A9624A;
+  --i-bronze: #B08550; --i-bronze2: #553C21; --i-shine: #FFEBD2;
+  --i-light: #FFD38A; --i-flame: #FFB547; --i-candle: #FFF1DC;
+  --i-ink: #F5EBDD; --i-bg: #24435A; --i-dusk: #24435A;
+}

@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Variante C · Candela</title>
+<link rel="stylesheet" href="illus.css">
+<style>
+  :root{
+    --bg:#F7F1E7; --surface:#FFFFFF; --surface-2:#EFE6D8; --primary:#2C3A5E; --primary-ink:#FFF8EC; --primary-soft:#E4E6EF;
+    --text:#1D2130; --muted:#6F6A72; --line:#EADFCF; --accent:#DDA046; --accent-soft:#F7E6C6;
+    --serif:Charter,"Bitstream Charter","Sitka Text",Cambria,Georgia,serif;
+    --sans:"Gill Sans","Gill Sans MT",Seravek,Calibri,"Segoe UI",sans-serif;
+    --r-lg:30px; --r-md:22px; --r-sm:14px; --shadow:0 18px 40px -22px rgba(44,58,94,.45);
+    --i-sky1:#2C3A5E; --i-sky2:#9C8AA0; --i-sea1:#7D93A8; --i-sea2:#3F5573; --i-cloud:#C9B9C4; --i-sun:#F2C27A;
+    --i-hill:#4F6170; --i-hill2:#71808C; --i-leaf:#3F5A4C; --i-leaf2:#587466; --i-trunk:#4A3B33;
+    --i-sand:#D9C8AE; --i-sand2:#C3AC88; --i-ice:#D6E0EA; --i-stone:#E2D2B9; --i-stone2:#C7B293; --i-roof:#9A6A55;
+    --i-bronze:#B08550; --i-bronze2:#5E4426; --i-shine:#FFF3DC; --i-light:#FFD27F; --i-flame:#FFB547; --i-candle:#FFF4E0;
+    --i-snow:#FFFFFF; --i-ink:#2C3A5E; --i-bg:#EFE6D8; --i-dusk:#34436A;
+  }
+  *{box-sizing:border-box;margin:0}
+  body{background:var(--bg);color:var(--text);font:16px/1.5 var(--sans);-webkit-font-smoothing:antialiased}
+  .app{max-width:430px;margin:0 auto;min-height:100vh;padding:0 0 104px}
+  .hero{position:relative;margin:12px 12px 0;height:440px;border-radius:var(--r-lg);overflow:hidden;color:var(--primary-ink);box-shadow:var(--shadow)}
+  .hero [data-illus]{position:absolute;inset:0}
+  .hero .t{position:relative;padding:40px 26px}
+  .hello{font-size:15px;opacity:.85}
+  h1{font-family:var(--serif);font-weight:400;font-size:52px;line-height:1;margin-top:4px}
+  .sub{font-family:var(--serif);font-style:italic;font-size:19px;opacity:.92;margin-top:8px;max-width:14em}
+  .dates{display:inline-block;margin-top:16px;font-size:13px;padding:5px 12px;border-radius:99px;background:rgba(255,248,236,.16);backdrop-filter:blur(6px)}
+  section{padding:0 24px;margin-top:34px}
+  h2{font-family:var(--serif);font-weight:400;font-size:24px;margin-bottom:14px}
+  .next{background:var(--surface);border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--shadow)}
+  .next .pic{height:150px}
+  .next .body{padding:20px 22px 22px}
+  .eyebrow{display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}
+  .eyebrow b{color:var(--accent);font-weight:600}
+  .next h3{font-family:var(--serif);font-weight:400;font-size:28px;line-height:1.1;margin:8px 0 6px}
+  .next .meta{font-size:14px;color:var(--muted)}
+  .next p{font-size:15px;margin-top:12px}
+  .pill{display:inline-block;margin-top:14px;font-size:13px;font-weight:600;padding:6px 14px;border-radius:99px;background:var(--accent-soft);color:#7A5214}
+  .carousel{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 24px 18px;margin:0 -24px;scrollbar-width:none}
+  .card{flex:none;width:232px;scroll-snap-align:start;text-decoration:none;color:inherit;background:var(--surface);border-radius:var(--r-md);overflow:hidden;box-shadow:var(--shadow)}
+  .card .pic{height:200px}
+  .card .c{padding:14px 16px 16px}
+  .card b{display:block;font-family:var(--serif);font-weight:400;font-size:19px;line-height:1.15}
+  .card small{font-size:13px;color:var(--muted)}
+  .pills{display:flex;flex-wrap:wrap;gap:10px}
+  .pills a{display:flex;align-items:center;gap:8px;padding:12px 18px;border-radius:99px;background:var(--primary);color:var(--primary-ink);text-decoration:none;font-size:15px}
+  .pills a.ghost{background:transparent;color:var(--primary);box-shadow:inset 0 0 0 1.5px var(--primary)}
+  .pills svg{width:18px;height:18px}
+  .book{display:flex;gap:18px;align-items:center;padding:22px;border-radius:var(--r-lg);background:var(--surface-2);text-decoration:none;color:inherit}
+  .book .n{font-family:var(--serif);font-size:48px;line-height:1;color:var(--primary)}
+  .book strong{display:block;font-family:var(--serif);font-weight:400;font-size:20px}
+  .book p{font-size:14px;color:var(--muted)}
+  nav{position:fixed;left:50%;transform:translateX(-50%);bottom:14px;width:calc(100% - 32px);max-width:398px;background:var(--primary);border-radius:99px;display:flex;justify-content:space-around;padding:10px 6px;box-shadow:var(--shadow)}
+  nav a{display:flex;align-items:center;gap:8px;padding:8px 14px;border-radius:99px;font-size:14px;color:rgba(255,248,236,.7);text-decoration:none}
+  nav a.on{background:var(--accent);color:var(--primary)}
+  nav svg{width:22px;height:22px}
+</style>
+</head>
+<body>
+<div class="app" id="app"></div>
+<script src="illus.js"></script>
+<script src="shared.js"></script>
+<script>
+loadHome().then(d => {
+  const n = d.next;
+  document.getElementById('app').innerHTML = `
+  <header class="hero">
+    <div data-illus="hero"></div>
+    <div class="t">
+      <p class="hello">${d.greeting}</p>
+      <h1>${d.trip.title}</h1>
+      <p class="sub">${d.trip.subtitle}</p>
+      <span class="dates">${d.range} · ${d.nDays} giorni</span>
+    </div>
+  </header>
+  <section>
+    <h2>Prossima tappa</h2>
+    ${n ? `<article class="next">
+      <div class="pic" data-illus="${n.ill}"></div>
+      <div class="body">
+        <p class="eyebrow"><span>Giorno ${n.dayN} · ${n.when.split(' · ')[0]}</span><b>${n.until}</b></p>
+        <h3>${n.name}</h3>
+        <p class="meta">${n.time.start}-${n.time.end} · ${n.town}</p>
+        <p>${n.summary}</p>
+        ${n.booking?.required && !n.booking.confirmed ? '<span class="pill">Da prenotare</span>' : ''}
+      </div>
+    </article>` : ''}
+  </section>
+  <section>
+    <h2>Luoghi del viaggio</h2>
+    <div class="carousel">${d.places.map(p => `
+      <a class="card" href="#"><div class="pic" data-illus="${p.ill}"></div><div class="c"><b>${p.name}</b><small>${p.town} · ${p.dayTxt}</small></div></a>`).join('')}
+    </div>
+  </section>
+  <section>
+    <div class="pills">
+      <a href="#">${ICON.list}Programma</a>
+      <a href="#">${ICON.today}Oggi</a>
+      <a class="ghost" href="#">${ICON.map}Mappa</a>
+      <a class="ghost" href="#">${ICON.info}Info utili</a>
+    </div>
+  </section>
+  <section>
+    <a class="book" href="#"><span class="n">${d.toBook.length}</span><div><strong>Da prenotare</strong><p>${d.toBook.length} su ${d.reqCount} prenotazioni ancora da fare</p></div></a>
+  </section>
+  <nav><a class="on" href="#">${ICON.home}Home</a><a href="#">${ICON.list}Programma</a><a href="#">${ICON.today}Oggi</a></nav>`;
+  fillIllus();
+});
+</script>
+</body>
+</html>

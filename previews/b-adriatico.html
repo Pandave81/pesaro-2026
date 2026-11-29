@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Variante B · Adriatico</title>
+<link rel="stylesheet" href="illus.css">
+<style>
+  :root{
+    --bg:#F5F1E8; --surface:#FFFDF8; --surface-2:#EAE4D6; --primary:#1E5A78; --primary-ink:#FFFFFF; --primary-soft:#DCE8EE;
+    --text:#17232B; --muted:#65727A; --line:#E3DCCD; --accent:#D27C55; --accent-soft:#F6E1D5;
+    --serif:"Baskerville","Libre Baskerville","Baskerville Old Face","Hoefler Text",Garamond,serif;
+    --sans:"Avenir Next",Avenir,"Segoe UI",Roboto,"Helvetica Neue",sans-serif;
+    --r-lg:16px; --r-md:12px; --r-sm:8px; --shadow:0 1px 0 rgba(23,35,43,.04);
+    --i-sky1:#DCE9EF; --i-sky2:#F5EEE2; --i-sea1:#9CC3D3; --i-sea2:#3F7F9C; --i-cloud:#FFFFFF; --i-sun:#F4C9A8;
+    --i-hill:#7E9D7A; --i-hill2:#A9C0A0; --i-leaf:#4E7556; --i-leaf2:#6E9471; --i-trunk:#6E5642;
+    --i-sand:#EFE3CB; --i-sand2:#DBC69C; --i-ice:#DDEEF4; --i-stone:#EAD9BE; --i-stone2:#D4BC97; --i-roof:#D27C55;
+    --i-bronze:#A57A45; --i-bronze2:#5F4527; --i-shine:#FFFFFF; --i-light:#F6C46E; --i-flame:#F0A23C; --i-candle:#FFF6E6;
+    --i-snow:#FFFFFF; --i-ink:#2F4752; --i-bg:#E9F0F0; --i-dusk:#3E6077;
+  }
+  *{box-sizing:border-box;margin:0}
+  body{background:var(--bg);color:var(--text);font:14.5px/1.45 var(--sans);-webkit-font-smoothing:antialiased}
+  .app{max-width:430px;margin:0 auto;min-height:100vh;padding-bottom:92px}
+  header{padding:48px 20px 0;display:flex;gap:14px;align-items:flex-end}
+  header .t{flex:1}
+  .hello{font-size:13px;color:var(--muted)}
+  h1{font-family:var(--serif);font-weight:400;font-size:36px;line-height:1.05;margin-top:2px}
+  .sub{font-size:13.5px;color:var(--muted);margin-top:4px}
+  .badge{display:inline-flex;gap:6px;align-items:center;margin-top:10px;font-size:12px;font-weight:600;color:var(--primary);background:var(--primary-soft);padding:4px 10px;border-radius:99px}
+  .strip{height:150px;margin:18px 20px 0;border-radius:var(--r-lg);overflow:hidden;border:1px solid var(--line)}
+  section{padding:0 20px;margin-top:22px}
+  .sec-h{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:10px}
+  h2{font-family:var(--serif);font-weight:400;font-size:19px}
+  .link{font-size:12.5px;color:var(--primary);text-decoration:none;font-weight:600}
+  .next{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden}
+  .next .top{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;background:var(--primary);color:var(--primary-ink);font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+  .next .top span{background:rgba(255,255,255,.18);padding:2px 9px;border-radius:99px;text-transform:none;letter-spacing:0}
+  .next .body{padding:14px;display:grid;grid-template-columns:52px 1fr;gap:12px}
+  .time{font-family:var(--serif);font-size:20px;line-height:1;color:var(--primary)}
+  .time small{display:block;font-family:var(--sans);font-size:11px;color:var(--muted);margin-top:4px}
+  .next h3{font-family:var(--serif);font-weight:400;font-size:19px;line-height:1.15}
+  .next p{font-size:13px;color:var(--muted);margin-top:4px}
+  .next .row{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+  .tag{font-size:11.5px;padding:3px 9px;border-radius:var(--r-sm);background:var(--surface-2);color:var(--text)}
+  .tag.warn{background:var(--accent-soft);color:#94482A;font-weight:600}
+  .carousel{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 20px 4px;margin:0 -20px;scrollbar-width:none}
+  .card{flex:none;width:112px;scroll-snap-align:start;text-decoration:none;color:inherit}
+  .card .ph{height:112px;border-radius:var(--r-md);overflow:hidden;border:1px solid var(--line)}
+  .photo-ph{height:100%;display:grid;place-content:center;justify-items:center;gap:4px;color:var(--muted);font-size:11px;
+    background:repeating-linear-gradient(135deg,var(--surface-2) 0 8px,var(--bg) 8px 16px)}
+  .card b{display:block;font-weight:600;font-size:12.5px;line-height:1.2;margin-top:6px}
+  .card small{font-size:11px;color:var(--muted)}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .tile{display:flex;align-items:center;gap:10px;padding:12px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);text-decoration:none;color:var(--text);font-weight:600;font-size:13.5px}
+  .tile span{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--primary-soft);color:var(--primary)}
+  .tile svg{width:19px;height:19px}
+  .list{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg)}
+  .list li{list-style:none;display:flex;justify-content:space-between;gap:10px;padding:11px 14px;border-top:1px solid var(--line);font-size:13.5px}
+  .list li:first-child{border-top:0}
+  .list li small{color:var(--muted);white-space:nowrap}
+  .list ul{padding:0}
+  nav{position:fixed;left:50%;transform:translateX(-50%);bottom:0;width:100%;max-width:430px;background:var(--surface);border-top:1px solid var(--line);display:flex;justify-content:space-around;padding:8px 0 calc(10px + env(safe-area-inset-bottom))}
+  nav a{display:flex;flex-direction:column;align-items:center;gap:2px;font-size:11px;color:var(--muted);text-decoration:none}
+  nav a.on{color:var(--primary);font-weight:700}
+  nav svg{width:22px;height:22px}
+</style>
+</head>
+<body>
+<div class="app" id="app"></div>
+<script src="illus.js"></script>
+<script src="shared.js"></script>
+<script>
+loadHome().then(d => {
+  const n = d.next;
+  document.getElementById('app').innerHTML = `
+  <header>
+    <div class="t">
+      <p class="hello">${d.greeting}</p>
+      <h1>${d.trip.title}</h1>
+      <p class="sub">${d.trip.subtitle}</p>
+      <span class="badge">${ICON.list.replace('<svg', '<svg width="14" height="14"')}${d.range} · ${d.nDays} giorni · ${d.nNights} notti</span>
+    </div>
+  </header>
+  <div class="strip" data-illus="hero"></div>
+  <section>
+    ${n ? `<article class="next">
+      <div class="top">Prossima tappa <span>${n.until}</span></div>
+      <div class="body">
+        <div class="time">${n.time.start}<small>${n.time.end}</small></div>
+        <div>
+          <h3>${n.name}</h3>
+          <p>${n.town} · ${n.when.split(' · ')[0]}</p>
+          <p>${n.summary}</p>
+          <div class="row">${n.booking?.required ? (n.booking.confirmed ? '<span class="tag">Prenotato</span>' : '<span class="tag warn">Da prenotare</span>') : ''}<span class="tag">Giorno ${n.dayN}</span>${n.enRoute ? '<span class="tag">Lungo la strada</span>' : ''}</div>
+        </div>
+      </div>
+    </article>` : ''}
+  </section>
+  <section>
+    <div class="sec-h"><h2>Luoghi del viaggio</h2><a class="link" href="#">Tutti</a></div>
+    <div class="carousel">${d.places.map(p => `
+      <a class="card" href="#"><div class="ph" data-illus="foto:${p.name}"></div><b>${p.name}</b><small>${p.town} · ${p.dayTxt}</small></a>`).join('')}
+    </div>
+  </section>
+  <section>
+    <div class="grid">
+      <a class="tile" href="#"><span>${ICON.list}</span>Programma</a>
+      <a class="tile" href="#"><span>${ICON.today}</span>Oggi</a>
+      <a class="tile" href="#"><span>${ICON.map}</span>Mappa</a>
+      <a class="tile" href="#"><span>${ICON.info}</span>Info utili</a>
+    </div>
+  </section>
+  <section>
+    <div class="sec-h"><h2>Da prenotare</h2><span class="link">${d.toBook.length} su ${d.reqCount}</span></div>
+    <div class="list"><ul>${d.toBook.map(s => `<li><span>${s.name}</span><small>giorno ${s.dayN} · ${s.time.start}</small></li>`).join('')}</ul></div>
+  </section>
+  <nav><a class="on" href="#">${ICON.home}Home</a><a href="#">${ICON.list}Programma</a><a href="#">${ICON.today}Oggi</a></nav>`;
+  fillIllus();
+});
+</script>
+</body>
+</html>

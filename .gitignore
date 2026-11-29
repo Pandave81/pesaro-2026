@@ -1,0 +1,6 @@
+# Configurazione locale degli strumenti
+.claude/
+.impeccable/
+
+# Mockup di riferimento di terzi: servono solo in sviluppo, non vanno pubblicati
+reference/
