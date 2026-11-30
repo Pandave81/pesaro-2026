@@ -136,7 +136,7 @@ js/views/home.js
 js/views/itinerary.js
 js/views/stop.js
 js/views/today.js
-icons/                     icone PWA generate nel progetto (SVG + PNG)
+icons/                     icone PWA in PNG, generate da assets/icon-src/icon.png
 assets/photos/             foto di Dave, se arrivano
 previews/                  varianti di Fase 2 (escluse dai controlli su colori e font)
 scripts/check.mjs          controlli di Fase 4

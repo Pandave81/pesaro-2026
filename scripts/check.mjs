@@ -130,13 +130,11 @@ for (const f of appFiles.filter(f => f !== 'css/tokens.css' && f !== 'manifest.w
   for (const [re, what] of colorChecks)
     for (const m of src.matchAll(re)) fail('token', `${f}:${lineOf(src, m.index)} ${what}: ${m[0].trim().slice(0, 40)}`);
 }
-// Manifest e icone sono generati da scripts/icons.mjs: i colori devono coincidere con i token
+// Il manifest è generato da scripts/icons.mjs: i colori devono coincidere con i token
 const tokens = read('css/tokens.css');
 const tokenVals = new Set([...tokens.matchAll(/#[0-9A-Fa-f]{6}\b/g)].map(m => m[0].toUpperCase()));
 for (const k of ['theme_color', 'background_color'])
   if (manifest[k] && !tokenVals.has(manifest[k].toUpperCase())) fail('token', `manifest ${k} ${manifest[k]} non è un token: rigenera con node scripts/icons.mjs`);
-for (const m of read('icons/icon.svg').matchAll(/#[0-9A-Fa-f]{6}\b/g))
-  if (!tokenVals.has(m[0].toUpperCase())) fail('token', `icons/icon.svg usa ${m[0]} che non è un token: rigenera con node scripts/icons.mjs`);
 
 // ---------- 4. testi dell'interfaccia ----------
 const DASHES = String.fromCharCode(0x2013) + String.fromCharCode(0x2014);

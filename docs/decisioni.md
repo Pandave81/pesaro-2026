@@ -34,3 +34,6 @@
 - **Spunte delle tappe**: automatiche quando finisce la fascia oraria; si possono togliere o mettere a mano e la scelta manuale prevale (localStorage).
 - **Ordine delle sezioni**: prossima tappa, poi tratta e meteo, poi Se piove, poi programma del giorno (resta com'è).
 - **Fuori dalle date** (proposta P3 approvata con la spec): prima del viaggio Oggi mostra il primo giorno con "Mancano N giorni"; dopo l'8 dicembre mostra l'ultimo giorno con "Viaggio concluso".
+
+## 2026-11-30 · Icona dell'app
+- **Favicon e icone PWA da un disegno generato con ChatGPT** su richiesta di Dave: sfera in bronzo con crepa ondulata sopra tre onde (blu, terracotta, blu), sfondo trasparente. Sorgente in `assets/icon-src/icon.png`; `node scripts/icons.mjs` ne ricava `favicon-32.png`, le icone 192 e 512 trasparenti, la maskable 512 e l'icona Apple 180 sul fondo `--bg` (Android e iOS non accettano la trasparenza). Sostituisce la vecchia icona SVG disegnata nel codice.

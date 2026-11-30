@@ -4,7 +4,7 @@
 // - Riquadri OSM: cache dei soli riquadri già visti, senza scaricare zone in anticipo.
 // - Meteo: solo rete; l'ultima previsione la conserva l'app in localStorage.
 
-const VERSION = 'v1';
+const VERSION = 'v2';
 const APP = `app-${VERSION}`;
 const TILES = 'tiles';
 const MAX_TILES = 600;
@@ -30,7 +30,7 @@ const PRECACHE = [
   './js/views/itinerary.js',
   './js/views/stop.js',
   './js/views/today.js',
-  './icons/icon.svg',
+  './icons/favicon-32.png',
   './icons/icon-192.png',
   './icons/icon-512.png',
   './icons/icon-maskable-512.png',
